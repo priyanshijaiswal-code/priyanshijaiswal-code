@@ -1,7 +1,7 @@
 <!-- Header banner -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f5fbf,100:7b2ff7&height=200&section=header&text=Priyanshi%20Jaiswal&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Frontend%20%26%20Full-Stack%20Developer&descSize=20&descAlignY=60" alt="Priyanshi Jaiswal banner" width="100%"/>
+<img src="banner.svg" alt="Priyanshi Jaiswal - AI Engineer, Frontend and Full-Stack Developer" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=7B2FF7&center=true&vCenter=true&width=640&lines=I+build+intelligent+products+people+love+to+use;Beautiful+interfaces+%2B+powerful+AI+backends;React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+FastAPI;Dreaming+big%3A+technology+that+empowers+everyone" alt="Typing intro" />
@@ -106,6 +106,6 @@ I love the whole journey of a product: a **clean, fast interface** in **React an
 
 ### 💡 *"Build things that empower people. Make the future feel within reach."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,100:1f5fbf&height=110&section=footer" width="100%" alt="footer"/>
+<img src="footer.svg" width="100%" alt="footer"/>
 
 </div>
