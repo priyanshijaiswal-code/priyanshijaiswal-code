@@ -19,7 +19,7 @@
 
 ## 👋 About Me
 
-I'm a **Computer Science student ** who believes the best technology feels effortless to the person using it.
+I'm a **Computer Science Engineering student ** who believes the best technology feels effortless to the person using it.
 
 I love the whole journey of a product: a **clean, fast interface** in **React and Next.js**, backed by **AI and APIs** that do the heavy thinking. I care about details people can see, like smooth interactions and clear design, and the ones they can't, like reliable backends and structured, explainable AI.
 
