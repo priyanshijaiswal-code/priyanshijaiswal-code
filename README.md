@@ -1,111 +1,125 @@
-<!-- Header banner -->
-<div align="center">
-
-<img src="banner.svg" alt="Priyanshi Jaiswal - AI Engineer, Frontend and Full-Stack Developer" width="100%"/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=7B2FF7&center=true&vCenter=true&width=640&lines=I+build+intelligent+products+people+love+to+use;Beautiful+interfaces+%2B+powerful+AI+backends;React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+FastAPI;Dreaming+big%3A+technology+that+empowers+everyone" alt="Typing intro" />
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:15191C,50:243B3D,100:182526&height=180&section=header&text=PRIYANSHI%20JAISWAL&fontSize=38&fontColor=E9E4D8&fontAlignY=42&desc=Building%20thoughtful%20things%20with%20technology.&descSize=13&descAlignY=65&descColor=C5BDAA" width="100%" /><br/><img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=15&duration=3000&pause=1000&color=9CC5B5&center=true&vCenter=true&width=550&lines=Computer+Engineering+Student;Full-Stack+AI+Engineer;Designing+interfaces+that+feel+alive;Turning+ideas+into+real+products" /><br/><a href="https://priyanshijaiswalportfolio.netlify.app">
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20WORLD-263B38?style=for-the-badge&logo=googlechrome&logoColor=E9E4D8"/>
 </a>
+<a href="https://github.com/priyanshijaiswal-code">
+  <img src="https://img.shields.io/badge/GITHUB-263B38?style=for-the-badge&logo=github&logoColor=E9E4D8"/>
+</a>
+<a href="https://www.linkedin.com/in/priyanshi-jaiswal-15b417318">
+  <img src="https://img.shields.io/badge/LET'S%20CONNECT-263B38?style=for-the-badge&logo=linkedin&logoColor=E9E4D8"/>
+</a><br/><br/>
 
-<br/>
+"Somewhere between logic and imagination, I build things."
 
-<a href="https://www.linkedin.com/in/priyanshi-jaiswal-15b417318"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:priyanshij983@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<img src="https://komarev.com/ghpvc/?username=priyanshijaiswal-code&label=Profile%20Views&color=7b2ff7&style=for-the-badge" alt="Profile views"/>
+</div>---
 
-</div>
+01 — A LITTLE ABOUT ME
+
+name: Priyanshi Jaiswal
+location: Mumbai, India
+education: Computer Engineering
+university: University of Mumbai
+
+role: Full-Stack AI Engineer
+focus:
+  - Frontend Engineering
+  - AI / ML Integration
+  - Backend Development
+  - Building End-to-End Products
+
+currently: Exploring the intersection of AI and product design
+mindset: Build. Experiment. Refine. Repeat.
+
+I enjoy building products where the model, the API, and the interface work together.
+
+I care about more than just making something functional. I want to understand how it works, why it works, and how it feels to use.
+
+02 — THE TOOLKIT
+
+<div align="center">LANGUAGES
+
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css" />FRONTEND
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind" />BACKEND & DATABASES
+
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,supabase,mongodb" />AI / ML & TOOLS
+
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,docker,git,github,postman,vscode" /></div>03 — THINGS I'VE BUILT
+
+<table>
+<tr>
+<td width="50%" valign="top">01 / StockBite
+
+Inventory intelligence for homes, cafes and kitchens.
+
+"Next.js" "TypeScript" "FastAPI" "Supabase"
+
+- Expiry tracking and waste logging
+- Smart meal planning
+- Real-time inventory updates
+
+</td>
+<td width="50%" valign="top">02 / SkillBridge
+
+An AI-powered resume-to-job-description gap analyzer.
+
+"React" "FastAPI" "PostgreSQL" "Llama 3.3"
+
+- Explainable skill matching
+- Evidence-based scoring
+- Secure authentication
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">03 / Live Note
+
+A real-time collaborative workspace.
+
+"Next.js" "Node.js" "Socket.io" "MongoDB" "Gemini"
+
+- Live multi-user editing
+- Real-time comments
+- AI-powered summaries
+
+</td>
+<td width="50%" valign="top">04 / Portfolio
+
+A little digital world of my own.
+
+"React" "JavaScript" "Creative Development"
+
+- Interactive koi pond
+- Immersive transitions
+- Experimental visual design
+
+</td>
+</tr>
+</table>04 — GITHUB ACTIVITY
+
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=priyanshijaiswal-code&show_icons=true&hide_border=true&bg_color=15191C&title_color=9CC5B5&icon_color=9CC5B5&text_color=E9E4D8" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshijaiswal-code&layout=compact&hide_border=true&bg_color=15191C&title_color=9CC5B5&text_color=E9E4D8" /><img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=priyanshijaiswal-code&hide_border=true&background=15191C&ring=9CC5B5&fire=C6A36A&currStreakLabel=9CC5B5&sideLabels=E9E4D8&dates=999999" /></div>05 — BEYOND THE CODE
+
+I believe the best ideas happen when engineering meets curiosity.
+
+I like experimenting with unconventional interfaces, exploring AI possibilities, and turning ambitious ideas into working products.
+
+I'm always learning something new, breaking something interesting, and building it better.
 
 ---
 
-## 👋 About Me
+<div align="center">HAVE AN INTERESTING IDEA?
 
-I'm a **Computer Science Engineering student ** who believes the best technology feels effortless to the person using it.
+Let's make something worth exploring.
 
-I love the whole journey of a product: a **clean, fast interface** in **React and Next.js**, backed by **AI and APIs** that do the heavy thinking. I care about details people can see, like smooth interactions and clear design, and the ones they can't, like reliable backends and structured, explainable AI.
+<a href="mailto:priyanshij983@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL%20ME-9CC5B5?style=for-the-badge&logo=gmail&logoColor=15191C"/>
+</a><br/><br/>
 
-**My dream:** to build products that put the power of AI into everyone's hands, and to make technology feel human, simple and empowering for people who never had that access before.
+<a href="https://priyanshijaiswalportfolio.netlify.app">PORTFOLIO</a> ·
+<a href="https://github.com/priyanshijaiswal-code">GITHUB</a> ·
+<a href="https://www.linkedin.com/in/priyanshi-jaiswal-15b417318">LINKEDIN</a>
 
-- 🎨 Crafting: responsive, real-time interfaces with **React**, **Next.js** and **TypeScript**
-- 🧠 Powering them with: **LLM APIs**, **FastAPI** and **PostgreSQL**
-- 🌱 Always learning: design, system thinking and production-grade engineering
-- 💬 Ask me about: frontend + AI products, real-time apps, resume analysis with LLMs
+<br/><br/>
 
----
-
-## 🚀 Featured Projects
-
-| Project | What it does | Stack | Links |
-|---|---|---|---|
-| **🌉 SkillBridge** | Compares a resume with a job description and shows skill matches, gaps and weak areas using an explainable **70/20/10 scoring model**. Skills need real project evidence to count. | FastAPI, React, PostgreSQL, Groq Llama 3.3 70B | [Live](https://skillbridge-production-25469108.up.railway.app) · [Code](https://github.com/priyanshijaiswal-code/skillbridge) |
-| **🍽️ StockBite** | Kitchen inventory app with expiry tracking, waste logging, low-stock alerts, meal planning and auto-reorder. | Next.js, TypeScript, FastAPI, Supabase | [Live](https://frontend-production-d718ce27.up.railway.app) · [Code](https://github.com/priyanshijaiswal-code/stockbite-v2) |
-| **📝 Live Note** | Real-time collaborative workspace with multi-user editing, live comments and AI summaries of long notes. | Next.js, Node.js, Socket.io, MongoDB, Gemini API | [Live](https://live-note-liard.vercel.app/) · [Code](https://github.com/priyanshijaiswal-code/Live-Note) |
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Backend & Databases**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**AI / ML**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq%20%7C%20Llama%203.3-F55036?style=for-the-badge)
-
-**Tools**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=priyanshijaiswal-code&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshijaiswal-code&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com/?user=priyanshijaiswal-code&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 *"Build things that empower people. Make the future feel within reach."*
-
-<img src="footer.svg" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B3D,100:15191C&height=100&section=footer" width="100%"/><sub>Designed with curiosity. Built with intention. © Priyanshi Jaiswal</sub>
 
 </div>
