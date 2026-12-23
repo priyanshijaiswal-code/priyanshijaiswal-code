@@ -1,117 +1,129 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:15191C,50:243B3D,100:182526&height=180&section=header&text=PRIYANSHI%20JAISWAL&fontSize=38&fontColor=E9E4D8&fontAlignY=42&desc=Building%20thoughtful%20things%20with%20technology.&descSize=13&descAlignY=65&descColor=C5BDAA" width="100%" /><br/><img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=15&duration=3000&pause=1000&color=9CC5B5&center=true&vCenter=true&width=550&lines=Computer+Engineering+Student;Full-Stack+AI+Engineer;Designing+interfaces+that+feel+alive;Turning+ideas+into+real+products" /><br/><a href="https://priyanshijaiswalportfolio.netlify.app">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20WORLD-263B38?style=for-the-badge&logo=googlechrome&logoColor=E9E4D8"/>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:172A29,45:284D43,100:416B59&text=PRIYANSHI%20JAISWAL&fontSize=42&fontColor=FFF8E9&fontAlignY=38&desc=ENGINEERING%20INTELLIGENCE.%20DESIGNING%20EXPERIENCES.&descSize=13&descColor=E5DCCB&descAlignY=58&animation=fadeIn" width="100%"/><br/><a href="https://priyanshijaiswalportfolio.netlify.app">
+<img src="https://img.shields.io/badge/PORTFOLIO-24483C?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF"/>
 </a>
-<a href="https://github.com/priyanshijaiswal-code">
-  <img src="https://img.shields.io/badge/GITHUB-263B38?style=for-the-badge&logo=github&logoColor=E9E4D8"/>
+<a href="https://github.com/priyanshijaiswal-code?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-24483C?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
 <a href="https://www.linkedin.com/in/priyanshi-jaiswal-15b417318">
-  <img src="https://img.shields.io/badge/LET'S%20CONNECT-263B38?style=for-the-badge&logo=linkedin&logoColor=E9E4D8"/>
+<img src="https://img.shields.io/badge/LINKEDIN-24483C?style=for-the-badge&logo=linkedin&logoColor=FFFFFF"/>
 </a><br/><br/>
 
-"Somewhere between logic and imagination, I build things."
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=9CCDB1&center=true&vCenter=true&width=650&lines=Full-Stack+AI+Engineer;Where+engineering+meets+imagination.;Building+intelligent+products%2C+end+to+end.;Code+with+purpose.+Design+with+intention." /><br/><br/>
 
-</div>---
+</div>✳ SUMMARY
 
-01 — A LITTLE ABOUT ME
+I build intelligent digital products where AI, engineering, and thoughtful interface design come together.
 
-name: Priyanshi Jaiswal
-location: Mumbai, India
-education: Computer Engineering
-university: University of Mumbai
+My work spans frontend engineering, backend architecture, database systems, and AI/ML integration. I enjoy taking ideas from an initial concept to a working, deployed product — paying attention to both the technical decisions behind the scenes and the experience on the screen.
 
-role: Full-Stack AI Engineer
-focus:
-  - Frontend Engineering
-  - AI / ML Integration
-  - Backend Development
-  - Building End-to-End Products
+I'm particularly interested in explainable AI, real-world problem solving, interactive interfaces, and technology that feels as good to use as it is to build.
 
-currently: Exploring the intersection of AI and product design
-mindset: Build. Experiment. Refine. Repeat.
+<br/>◈ SELECTED WORK
 
-I enjoy building products where the model, the API, and the interface work together.
-
-I care about more than just making something functional. I want to understand how it works, why it works, and how it feels to use.
-
-02 — THE TOOLKIT
-
-<div align="center">LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css" />FRONTEND
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind" />BACKEND & DATABASES
-
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,supabase,mongodb" />AI / ML & TOOLS
-
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,docker,git,github,postman,vscode" /></div>03 — THINGS I'VE BUILT
+An evolving collection of ideas turned into working products.
 
 <table>
 <tr>
-<td width="50%" valign="top">01 / StockBite
+<td width="50%" valign="top"><h3>01. STOCKBITE</h3><img src="https://img.shields.io/badge/INVENTORY%20INTELLIGENCE-315B49?style=flat-square"/>An intelligent inventory management platform designed to reduce food waste and simplify kitchen operations.
 
-Inventory intelligence for homes, cafes and kitchens.
+Built with
 
 "Next.js" "TypeScript" "FastAPI" "Supabase"
 
-- Expiry tracking and waste logging
+- Expiry and waste tracking
 - Smart meal planning
-- Real-time inventory updates
+- Low-stock alerts
+- Atomic inventory updates
+
+<a href="https://github.com/priyanshijaiswal-code/stockbite-v2">↗ SOURCE CODE</a>
 
 </td>
-<td width="50%" valign="top">02 / SkillBridge
+<td width="50%" valign="top"><h3>02. SKILLBRIDGE</h3><img src="https://img.shields.io/badge/AI%20CAREER%20ANALYTICS-315B49?style=flat-square"/>An AI-powered platform that analyzes resumes against job descriptions to identify skill gaps and generate explainable readiness insights.
 
-An AI-powered resume-to-job-description gap analyzer.
+Built with
 
 "React" "FastAPI" "PostgreSQL" "Llama 3.3"
 
 - Explainable skill matching
 - Evidence-based scoring
-- Secure authentication
+- JWT authentication
+- Structured AI responses
+
+<a href="https://github.com/priyanshijaiswal-code/skillbridge">↗ SOURCE CODE</a>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">03 / Live Note
+<td width="50%" valign="top"><h3>03. LIVE NOTE</h3><img src="https://img.shields.io/badge/REAL--TIME%20COLLABORATION-315B49?style=flat-square"/>A collaborative workspace combining real-time editing with AI-powered summaries.
 
-A real-time collaborative workspace.
+Built with
 
 "Next.js" "Node.js" "Socket.io" "MongoDB" "Gemini"
 
-- Live multi-user editing
-- Real-time comments
-- AI-powered summaries
+- Multi-user live editing
+- Synchronized comments
+- AI-generated summaries
+
+<a href="https://github.com/priyanshijaiswal-code/Live-Note">↗ SOURCE CODE</a>
+
+<br/><a href="https://live-note-liard.vercel.app/">↗ LIVE APPLICATION</a>
 
 </td>
-<td width="50%" valign="top">04 / Portfolio
+<td width="50%" valign="top"><h3>04. SCAM DETECTOR</h3><img src="https://img.shields.io/badge/EXPLAINABLE%20MACHINE%20LEARNING-315B49?style=flat-square"/>A multi-layer scam detection system that analyzes suspicious messages and identifies potential phishing signals.
 
-A little digital world of my own.
+Built with
 
-"React" "JavaScript" "Creative Development"
+"Python" "Scikit-learn" "NLP"
 
-- Interactive koi pond
-- Immersive transitions
-- Experimental visual design
+- TF-IDF classification
+- Explainable flagged words
+- URL risk analysis
+- Risk scoring dashboard
+
+<a href="https://github.com/priyanshijaiswal-code/scam-ai">↗ SOURCE CODE</a>
+
+<br/><a href="https://scam-ai-2.onrender.com">↗ LIVE APPLICATION</a>
 
 </td>
 </tr>
-</table>04 — GITHUB ACTIVITY
+</table><div align="center"><a href="https://github.com/priyanshijaiswal-code?tab=repositories">
+<img src="https://img.shields.io/badge/DISCOVER%20MORE%20PROJECTS-315B49?style=for-the-badge&logo=github&logoColor=white"/>
+</a></div>---
 
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=priyanshijaiswal-code&show_icons=true&hide_border=true&bg_color=15191C&title_color=9CC5B5&icon_color=9CC5B5&text_color=E9E4D8" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshijaiswal-code&layout=compact&hide_border=true&bg_color=15191C&title_color=9CC5B5&text_color=E9E4D8" /><img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=priyanshijaiswal-code&hide_border=true&background=15191C&ring=9CC5B5&fire=C6A36A&currStreakLabel=9CC5B5&sideLabels=E9E4D8&dates=999999" /></div>05 — BEYOND THE CODE
+◈ TECHNOLOGY & TOOLS
 
-I believe the best ideas happen when engineering meets curiosity.
+<div align="center">LANGUAGES
 
-I like experimenting with unconventional interfaces, exploring AI possibilities, and turning ambitious ideas into working products.
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=light"/>FRONTEND ENGINEERING
 
-I'm always learning something new, breaking something interesting, and building it better.
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=light"/>BACKEND & DATA
+
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,supabase,mongodb&theme=light"/>AI / ML & DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,docker,git,github,postman,vscode&theme=light"/></div>---
+
+◈ GITHUB ANALYTICS
+
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=priyanshijaiswal-code&show_icons=true&hide_border=true&bg_color=F2F5EF&title_color=285B45&text_color=263D32&icon_color=398565&ring_color=398565"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshijaiswal-code&layout=compact&hide_border=true&bg_color=F2F5EF&title_color=285B45&text_color=263D32"/><br/><br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=priyanshijaiswal-code&hide_border=true&background=F2F5EF&ring=398565&fire=C69D58&currStreakLabel=285B45&sideLabels=285B45&dates=65766A&currStreakNum=263D32&sideNums=263D32"/></div>---
+
+◈ THE THINKING BEHIND THE BUILDING
+
+I believe technology should not just solve problems — it should open possibilities.
+
+Beyond writing code, I'm interested in exploring unconventional design, intelligent systems, creative development, and ideas that challenge the usual way of building software.
+
+Curiosity is the starting point. Building is the answer.
 
 ---
 
-<div align="center">HAVE AN INTERESTING IDEA?
+<div align="center">LET'S CREATE SOMETHING MEANINGFUL.
 
-Let's make something worth exploring.
+Have an interesting idea, collaboration, or opportunity?
 
 <a href="mailto:priyanshij983@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL%20ME-9CC5B5?style=for-the-badge&logo=gmail&logoColor=15191C"/>
+<img src="https://img.shields.io/badge/GET%20IN%20TOUCH-315B49?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a><br/><br/>
 
 <a href="https://priyanshijaiswalportfolio.netlify.app">PORTFOLIO</a> ·
@@ -120,6 +132,6 @@ Let's make something worth exploring.
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B3D,100:15191C&height=100&section=footer" width="100%"/><sub>Designed with curiosity. Built with intention. © Priyanshi Jaiswal</sub>
+<sub>Designed with intention · Built with curiosity · Always evolving.</sub>
 
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:416B59,100:172A29&section=footer" width="100%"/></div>
