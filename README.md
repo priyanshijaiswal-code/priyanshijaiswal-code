@@ -1,137 +1,76 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:172A29,45:284D43,100:416B59&text=PRIYANSHI%20JAISWAL&fontSize=42&fontColor=FFF8E9&fontAlignY=38&desc=ENGINEERING%20INTELLIGENCE.%20DESIGNING%20EXPERIENCES.&descSize=13&descColor=E5DCCB&descAlignY=58&animation=fadeIn" width="100%"/><br/><a href="https://priyanshijaiswalportfolio.netlify.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-24483C?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF"/>
-</a>
-<a href="https://github.com/priyanshijaiswal-code?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-24483C?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-</a>
-<a href="https://www.linkedin.com/in/priyanshi-jaiswal-15b417318">
-<img src="https://img.shields.io/badge/LINKEDIN-24483C?style=for-the-badge&logo=linkedin&logoColor=FFFFFF"/>
-</a><br/><br/>
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=9CCDB1&center=true&vCenter=true&width=650&lines=Full-Stack+AI+Engineer;Where+engineering+meets+imagination.;Building+intelligent+products%2C+end+to+end.;Code+with+purpose.+Design+with+intention." /><br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2430,100:ff6b1a&height=200&section=header&text=Priyanshi%20Jaiswal&fontSize=48&fontColor=ffffff&fontAlignY=38" width="100%" alt="Priyanshi Jaiswal" />
 
-</div>✳ SUMMARY
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF6B1A&center=true&vCenter=true&width=600&lines=Software+Developer;Full-Stack+%2B+AI+Builder;Software+meets+Hardware" alt="Typing intro" />
 
-I build intelligent digital products where AI, engineering, and thoughtful interface design come together.
+[![Portfolio](https://img.shields.io/badge/Portfolio-1f2430?style=for-the-badge&logo=vercel&logoColor=ff6b1a)](YOUR_PORTFOLIO_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1f2430?style=for-the-badge&logo=linkedin&logoColor=ff6b1a)](https://linkedin.com/in/priyanshi-jaiswal-15b417318)
+[![Email](https://img.shields.io/badge/Email-1f2430?style=for-the-badge&logo=gmail&logoColor=ff6b1a)](mailto:priyanshij983@gmail.com)
 
-My work spans frontend engineering, backend architecture, database systems, and AI/ML integration. I enjoy taking ideas from an initial concept to a working, deployed product — paying attention to both the technical decisions behind the scenes and the experience on the screen.
+</div>
 
-I'm particularly interested in explainable AI, real-world problem solving, interactive interfaces, and technology that feels as good to use as it is to build.
+## ⚡ Professional Summary
 
-<br/>◈ SELECTED WORK
+Software developer who builds across the stack: FastAPI and PostgreSQL backends, LLM-powered products, animated 3D web experiences and gesture-controlled hardware. I enjoy turning an idea into a working, polished product.
 
-An evolving collection of ideas turned into working products.
+## 🚀 Projects
 
-<table>
-<tr>
-<td width="50%" valign="top"><h3>01. STOCKBITE</h3><img src="https://img.shields.io/badge/INVENTORY%20INTELLIGENCE-315B49?style=flat-square"/>An intelligent inventory management platform designed to reduce food waste and simplify kitchen operations.
+### 🤖 AI & Full-Stack
 
-Built with
+| Project | What it does | Stack |
+|---|---|---|
+| **[SkillBridge](https://github.com/priyanshijaiswal-code/skillbridge)** | Resume and job description gap analyzer with evidence-based scoring | FastAPI, PostgreSQL, React, Groq |
+| **[BrandPilot AI](https://github.com/priyanshijaiswal-code/BrandPilotAI)** · [live](https://brand-pilot-ai-sigma.vercel.app/) | Team project (my role: backend): reviews copy against brand guidelines | FastAPI, TypeScript, pgvector, Groq |
+| **[Live Note](https://github.com/priyanshijaiswal-code/Live-Note)** · [live](https://live-note-liard.vercel.app/) | Real-time collaborative workspace with AI summaries | Next.js, Socket.io, MongoDB, Gemini |
+| **AI Scam Detection System** | Detects scams using AI | AI/ML |
 
-"Next.js" "TypeScript" "FastAPI" "Supabase"
+### ⚙️ Web Apps & Software
 
-- Expiry and waste tracking
-- Smart meal planning
-- Low-stock alerts
-- Atomic inventory updates
+| Project | What it does | Stack |
+|---|---|---|
+| **[StockBite](https://github.com/priyanshijaiswal-code/stockbite-v2)** | Inventory, expiry, waste and auto-reorder for kitchens | Next.js, FastAPI, Supabase |
+| **[Banking Management System](https://github.com/priyanshijaiswal-code/Bank-Mangement)** · [live](https://bg2t5pbzn7vkbgmmytfuh5.streamlit.app/) | Account management with web and CLI interfaces | Python, Streamlit |
+| **GitMotion** | Animates code logic flows | Next.js, CodeMirror, Canvas |
 
-<a href="https://github.com/priyanshijaiswal-code/stockbite-v2">↗ SOURCE CODE</a>
+### 🎨 Creative Frontend
 
-</td>
-<td width="50%" valign="top"><h3>02. SKILLBRIDGE</h3><img src="https://img.shields.io/badge/AI%20CAREER%20ANALYTICS-315B49?style=flat-square"/>An AI-powered platform that analyzes resumes against job descriptions to identify skill gaps and generate explainable readiness insights.
+| Project | What it does | Stack |
+|---|---|---|
+| **[Norden Audio N-01](https://github.com/priyanshijaiswal-code/headphone)** · [live](https://priyanshijaiswal-code.github.io/headphone/) | 3D headphone launch page with exploded view | Three.js, GSAP, Lenis |
+| **[Atelier Kova](https://github.com/priyanshijaiswal-code/caffee)** · [live](https://priyanshijaiswal-code.github.io/caffee/) | Specialty coffee storefront | JavaScript, GSAP, Canvas |
+| **[Maison Velour](https://priyanshijaiswal-code.github.io/perfume_brand/)** | Luxury perfume brand experience | JavaScript, GSAP, Canvas |
+| **[Moodflix](https://github.com/priyanshijaiswal-code/moodflix)** · [live](https://priyanshijaiswal-code.github.io/moodflix/) | Matches movies to your mood | Web |
 
-Built with
+### 📱 Mobile
 
-"React" "FastAPI" "PostgreSQL" "Llama 3.3"
+| Project | What it does | Stack |
+|---|---|---|
+| **AttendEase** | Offline-first attendance tracker | Flutter |
 
-- Explainable skill matching
-- Evidence-based scoring
-- JWT authentication
-- Structured AI responses
+### 🔌 Hardware & Embedded
 
-<a href="https://github.com/priyanshijaiswal-code/skillbridge">↗ SOURCE CODE</a>
+| Project | What it does | Stack |
+|---|---|---|
+| **Gesture-Controlled Hexacopter** | Drone flown with hand gestures | ESP32, MPU6050, NRF24L01, F405 |
+| **Gesture-Controlled RC Car** | Camera-based hand tracking drives a car (prototype) | MediaPipe, ESP32 |
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><h3>03. LIVE NOTE</h3><img src="https://img.shields.io/badge/REAL--TIME%20COLLABORATION-315B49?style=flat-square"/>A collaborative workspace combining real-time editing with AI-powered summaries.
+## 🛠️ Toolbox
 
-Built with
+<div align="center">
 
-"Next.js" "Node.js" "Socket.io" "MongoDB" "Gemini"
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,fastapi,react,nextjs,threejs,postgres,supabase,sklearn&perline=6" alt="Python, Java, JavaScript, TypeScript, FastAPI, React, Next.js, Three.js, PostgreSQL, Supabase, scikit-learn" />
 
-- Multi-user live editing
-- Synchronized comments
-- AI-generated summaries
+</div>
 
-<a href="https://github.com/priyanshijaiswal-code/Live-Note">↗ SOURCE CODE</a>
+**Also:** SQL, pandas, NumPy, data visualization, LLM APIs (Groq/Llama, Gemini), flight control, gesture-based control
 
-<br/><a href="https://live-note-liard.vercel.app/">↗ LIVE APPLICATION</a>
+## 📊 GitHub Activity
 
-</td>
-<td width="50%" valign="top"><h3>04. SCAM DETECTOR</h3><img src="https://img.shields.io/badge/EXPLAINABLE%20MACHINE%20LEARNING-315B49?style=flat-square"/>A multi-layer scam detection system that analyzes suspicious messages and identifies potential phishing signals.
+<div align="center">
 
-Built with
+<img src="https://streak-stats.demolab.com?user=priyanshijaiswal-code&hide_border=true&background=1f2430&ring=ff6b1a&fire=ff6b1a&currStreakLabel=ff6b1a&sideNums=ffffff&currStreakNum=ffffff&sideLabels=c9ced8&dates=8b93a3" alt="GitHub streak" />
 
-"Python" "Scikit-learn" "NLP"
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2430,100:ff6b1a&height=100&section=footer" width="100%" alt="" />
 
-- TF-IDF classification
-- Explainable flagged words
-- URL risk analysis
-- Risk scoring dashboard
-
-<a href="https://github.com/priyanshijaiswal-code/scam-ai">↗ SOURCE CODE</a>
-
-<br/><a href="https://scam-ai-2.onrender.com">↗ LIVE APPLICATION</a>
-
-</td>
-</tr>
-</table><div align="center"><a href="https://github.com/priyanshijaiswal-code?tab=repositories">
-<img src="https://img.shields.io/badge/DISCOVER%20MORE%20PROJECTS-315B49?style=for-the-badge&logo=github&logoColor=white"/>
-</a></div>---
-
-◈ TECHNOLOGY & TOOLS
-
-<div align="center">LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=light"/>FRONTEND ENGINEERING
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=light"/>BACKEND & DATA
-
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,supabase,mongodb&theme=light"/>AI / ML & DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,docker,git,github,postman,vscode&theme=light"/></div>---
-
-◈ GITHUB ANALYTICS
-
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=priyanshijaiswal-code&show_icons=true&hide_border=true&bg_color=F2F5EF&title_color=285B45&text_color=263D32&icon_color=398565&ring_color=398565"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshijaiswal-code&layout=compact&hide_border=true&bg_color=F2F5EF&title_color=285B45&text_color=263D32"/><br/><br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=priyanshijaiswal-code&hide_border=true&background=F2F5EF&ring=398565&fire=C69D58&currStreakLabel=285B45&sideLabels=285B45&dates=65766A&currStreakNum=263D32&sideNums=263D32"/></div>---
-
-◈ THE THINKING BEHIND THE BUILDING
-
-I believe technology should not just solve problems — it should open possibilities.
-
-Beyond writing code, I'm interested in exploring unconventional design, intelligent systems, creative development, and ideas that challenge the usual way of building software.
-
-Curiosity is the starting point. Building is the answer.
-
----
-
-<div align="center">LET'S CREATE SOMETHING MEANINGFUL.
-
-Have an interesting idea, collaboration, or opportunity?
-
-<a href="mailto:priyanshij983@gmail.com">
-<img src="https://img.shields.io/badge/GET%20IN%20TOUCH-315B49?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a><br/><br/>
-
-<a href="https://priyanshijaiswalportfolio.netlify.app">PORTFOLIO</a> ·
-<a href="https://github.com/priyanshijaiswal-code">GITHUB</a> ·
-<a href="https://www.linkedin.com/in/priyanshi-jaiswal-15b417318">LINKEDIN</a>
-
-<br/><br/>
-
-<sub>Designed with intention · Built with curiosity · Always evolving.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:416B59,100:172A29&section=footer" width="100%"/></div>
+</div>
