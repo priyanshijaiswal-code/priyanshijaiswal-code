@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=B76E79&center=true&vCenter=true&width=600&lines=Software+Developer;Full-Stack+%2B+AI+Builder;Software+meets+Hardware" alt="Typing intro" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1a1033?style=for-the-badge&logo=vercel&logoColor=b76e79)](YOUR_PORTFOLIO_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1a1033?style=for-the-badge&logo=netlify&logoColor=b76e79)](https://priyanshijaiswalportfolio.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1033?style=for-the-badge&logo=linkedin&logoColor=b76e79)](https://linkedin.com/in/priyanshi-jaiswal-15b417318)
 [![Email](https://img.shields.io/badge/Email-1a1033?style=for-the-badge&logo=gmail&logoColor=b76e79)](mailto:priyanshij983@gmail.com)
 
