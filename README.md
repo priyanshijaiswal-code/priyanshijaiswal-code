@@ -10,7 +10,7 @@
 
 </div>
 
-## ✨ Professional Summary
+## ✨ Summary
 
 Software developer who builds across the stack: FastAPI and PostgreSQL backends, LLM-powered products, animated 3D web experiences and gesture-controlled hardware. I enjoy turning an idea into a working, polished product.
 
