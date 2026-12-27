@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="card.svg" width="100%" alt="Priyanshi Jaiswal, software developer: profile card and tech stack" />
+<img src="profile.svg" width="100%" alt="Priyanshi Jaiswal, software developer: profile card and tech stack" />
 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=B76E79&center=true&vCenter=true&width=600&lines=Software+Developer;Full-Stack+%2B+AI+Builder;Software+meets+Hardware" alt="Typing intro" />
