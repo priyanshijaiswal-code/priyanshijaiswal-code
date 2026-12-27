@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+<defs>
+<pattern id="px" y="4" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#0d1117" stroke-width="2"/></pattern>
+<g id="name" fill="none" stroke-width="1" stroke-linecap="square">
+<g transform="translate(176 20) scale(16) translate(.5 .5)">
+<path d="M0 6V0H4V3H0"/>
+<path transform="translate(6)" d="M0 6V0H4V3H0M2 4H3V5H4V6"/>
+<path transform="translate(12)" d="M0 0H4M2 0V6M0 6H4"/>
+<path transform="translate(18)" d="M0 0V2H1V3H3V2H4V0M2 3V6"/>
+<path transform="translate(24)" d="M0 6V0H4V6M0 3H4"/>
+<path transform="translate(30)" d="M0 6V0M4 0V6M0 1H1V2H2V3H3V4H4"/>
+<path transform="translate(36)" d="M4 0H0V3H4V6H0"/>
+<path transform="translate(42)" d="M0 0V6M4 0V6M0 3H4"/>
+<path transform="translate(48)" d="M0 0H4M2 0V6M0 6H4"/>
+</g>
+<g transform="translate(272 164) scale(16) translate(.5 .5)">
+<path d="M0 0H4M3 0V6H0V4"/>
+<path transform="translate(6)" d="M0 6V0H4V6M0 3H4"/>
+<path transform="translate(12)" d="M0 0H4M2 0V6M0 6H4"/>
+<path transform="translate(18)" d="M4 0H0V3H4V6H0"/>
+<path transform="translate(24)" d="M0 0V6H1V5H2V3V5H3V6H4V0"/>
+<path transform="translate(30)" d="M0 6V0H4V6M0 3H4"/>
+<path transform="translate(36)" d="M0 0V6H4"/>
+</g>
+</g>
+</defs>
+<rect width="1200" height="300" rx="16" fill="#0d1117"/>
+<use href="#name" x="6" y="6" stroke="#7a3b5c"/>
+<use href="#name" stroke="#ffc0cb"><animate attributeName="stroke" values="#ffc0cb;#ff8fc7;#cbb7ff;#ffc0cb" dur="5s" repeatCount="indefinite"/></use>
+<rect width="1200" height="300" rx="16" fill="url(#px)"/>
+</svg>
