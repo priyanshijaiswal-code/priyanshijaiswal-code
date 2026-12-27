@@ -38,64 +38,64 @@ text{font:20px Consolas,Menlo,monospace;fill:#fff}
 <text x="55" y="75">PRIYANSHI</text>
 <text x="265" y="75" text-anchor="end" class="k">DEV</text>
 <rect x="55" y="95" width="210" height="140" rx="8" fill="#120a26"/>
-<g transform="translate(160 168)">
+<g transform="translate(160 156)">
+<!-- Lavender Hoodie Body -->
+<path d="M-46 79L-40 42Q-28 30 0 30Q28 30 40 42L46 79Z" fill="#b79ced"/>
+<!-- Hood Collar -->
+<path d="M-28 32Q0 48 28 32Q20 26 0 26Q-20 26 -28 32Z" fill="#9f7aea"/>
+<!-- Hoodie Drawstrings -->
+<path d="M-10 38V52M10 38V50" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="-10" cy="53" r="1.8" fill="#ff8fc7"/>
+<circle cx="10" cy="51" r="1.8" fill="#ff8fc7"/>
+
+<!-- Waving Left Arm & Paw -->
+<g>
+<animateTransform attributeName="transform" type="rotate" values="0 -38 48;-14 -38 48;8 -38 48;0 -38 48" dur="1.8s" repeatCount="indefinite"/>
+<path d="M-36 46L-62 28" stroke="#b79ced" stroke-width="14" stroke-linecap="round"/>
+<path d="M-36 46L-62 28" stroke="#9f7aea" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+<!-- White Paw -->
+<circle cx="-64" cy="24" r="10" fill="#f1f5f9"/>
+<ellipse cx="-64" cy="25" rx="4.5" ry="3.5" fill="#ff8fc7"/>
+<circle cx="-69" cy="19" r="1.8" fill="#ff8fc7"/>
+<circle cx="-64" cy="17.5" r="1.8" fill="#ff8fc7"/>
+<circle cx="-59" cy="19" r="1.8" fill="#ff8fc7"/>
+</g>
+
+<!-- Tiny Laptop on Right -->
+<g transform="translate(26 42)">
+<rect x="-12" y="24" width="44" height="5" rx="2" fill="#cbd5e1"/>
+<rect x="-6" y="0" width="38" height="25" rx="3" fill="#475569" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="-3" y="3" width="32" height="19" rx="1" fill="#0f172a"/>
+<!-- Mini code lines on screen -->
+<path d="M0 7H14M0 11H20M0 15H10" stroke="#ff8fc7" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="24" cy="15" r="2" fill="#cbb7ff"/>
+</g>
+
 <!-- Ears -->
-<path d="M-42 -12L-48 -58L-14 -34ZM42 -12L48 -58L14 -34Z" fill="#6d8098"/>
-<path d="M-38 -18L-42 -49L-20 -32ZM38 -18L42 -49L20 -32Z" fill="#e8b8c8"/>
+<path d="M-36 -10L-42 -50L-12 -30ZM36 -10L42 -50L12 -30Z" fill="#6d8098"/>
+<path d="M-32 -16L-36 -42L-16 -28ZM32 -16L36 -42L16 -28Z" fill="#e8b8c8"/>
 <!-- Cheek fur tufts -->
-<path d="M-46 6L-64 10L-50 20L-60 28L-40 30ZM46 6L64 10L50 20L60 28L40 30Z" fill="#6d8098"/>
+<path d="M-40 6L-56 10L-44 18L-52 24L-34 26ZM40 6L56 10L44 18L52 24L34 26Z" fill="#6d8098"/>
 <!-- Head -->
-<ellipse rx="46" ry="40" fill="#6d8098"/>
+<ellipse rx="40" ry="34" fill="#6d8098"/>
 <!-- Forehead fur ridge -->
-<path d="M-12 -36Q0 -46 12 -36L8 -26Q0 -30 -8 -26Z" fill="#4f6076"/>
+<path d="M-10 -31Q0 -40 10 -31L7 -22Q0 -26 -7 -22Z" fill="#4f6076"/>
 <!-- White muzzle & lower cheeks -->
-<path d="M-40 12Q-44 36 -16 38Q0 40 16 38Q44 36 40 12Q28 2 0 6Q-28 2 -40 12Z" fill="#f1f5f9"/>
-<ellipse cx="0" cy="-2" rx="30" ry="18" fill="#6d8098"/>
+<path d="M-34 10Q-38 30 -14 32Q0 34 14 32Q38 30 34 10Q24 2 0 5Q-24 2 -34 10Z" fill="#f1f5f9"/>
+<ellipse cx="0" cy="-2" rx="26" ry="15" fill="#6d8098"/>
 <!-- White eye patches / brows -->
-<path d="M-30 -6Q-18 -24 -4 -8Q0 -2 -4 6L-28 6Z" fill="#f1f5f9"/>
-<path d="M30 -6Q18 -24 4 -8Q0 -2 4 6L28 6Z" fill="#f1f5f9"/>
+<path d="M-26 -5Q-15 -20 -4 -7Q0 -2 -4 5L-24 5Z" fill="#f1f5f9"/>
+<path d="M26 -5Q15 -20 4 -7Q0 -2 4 5L24 5Z" fill="#f1f5f9"/>
 <!-- Eyes -->
-<ellipse cx="-16" cy="-7" rx="11" ry="14" fill="#f4e04d" stroke="#1a1033" stroke-width="2"/>
-<ellipse cx="16" cy="-7" rx="11" ry="14" fill="#f4e04d" stroke="#1a1033" stroke-width="2"/>
+<ellipse cx="-14" cy="-6" rx="9.5" ry="12" fill="#f4e04d" stroke="#1a1033" stroke-width="2"/>
+<ellipse cx="14" cy="-6" rx="9.5" ry="12" fill="#f4e04d" stroke="#1a1033" stroke-width="2"/>
 <!-- Blinking pupils -->
 <g fill="#1a1033">
-<ellipse cx="-14" cy="-7" rx="4.5" ry="6"><animate attributeName="ry" values="6;6;0.8;6" keyTimes="0;.9;.95;1" dur="4s" repeatCount="indefinite"/></ellipse>
-<ellipse cx="14" cy="-7" rx="4.5" ry="6"><animate attributeName="ry" values="6;6;0.8;6" keyTimes="0;.9;.95;1" dur="4s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="-12.5" cy="-6" rx="3.8" ry="5"><animate attributeName="ry" values="5;5;0.8;5" keyTimes="0;.9;.95;1" dur="4s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="12.5" cy="-6" rx="3.8" ry="5"><animate attributeName="ry" values="5;5;0.8;5" keyTimes="0;.9;.95;1" dur="4s" repeatCount="indefinite"/></ellipse>
 </g>
 <!-- Eye glints -->
-<circle cx="-12.5" cy="-10" r="1.6" fill="#fff"/>
-<circle cx="15.5" cy="-10" r="1.6" fill="#fff"/>
+<circle cx="-11" cy="-8.5" r="1.4" fill="#fff"/>
+<circle cx="14" cy="-8.5" r="1.4" fill="#fff"/>
 <!-- Expressive eyebrows -->
-<path d="M-29 -22Q-17 -31 -6 -24M29 -22Q17 -31 6 -24" fill="none" stroke="#1a1033" stroke-width="3" stroke-linecap="round"/>
-<!-- Nose -->
-<ellipse cx="0" cy="8" rx="8" ry="5.5" fill="#1a1033"/>
-<ellipse cx="-2" cy="6.5" rx="2.5" ry="1.5" fill="#ff8fc7" opacity=".7"/>
-<!-- Smirk / Mouth -->
-<path d="M0 13.5V20M0 20Q-14 31 -24 22M0 20Q14 31 24 22" fill="none" stroke="#1a1033" stroke-width="2.5" stroke-linecap="round"/>
-<!-- Whiskers -->
-<g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round">
-<path d="M-32 14L-72 6M-34 21L-74 21M-32 27L-70 35"/>
-<path d="M32 14L72 6M34 21L74 21M32 27L70 35"/>
-</g>
-</g>
-<text x="55" y="270" class="k">Ability: Full Stack</text>
-<text x="55" y="300">Ships ideas as apps.</text>
-<text x="55" y="340" class="k">Move: Deploy</text>
-</g>
-
-<path stroke="#596273" d="M325 45H1170M325 230H1170"/>
-<text x="325" y="80" class="k">. Role:</text><path class="d" d="M480 74H955"/><text x="1170" y="80" text-anchor="end">Software Developer</text>
-<text x="325" y="112" class="k">. Backend:</text><path class="d" d="M480 106H790"/><text x="1170" y="112" text-anchor="end">Python, FastAPI, PostgreSQL, Java</text>
-<text x="325" y="144" class="k">. Frontend:</text><path class="d" d="M480 138H750"/><text x="1170" y="144" text-anchor="end">React, Next.js, TypeScript, Three.js</text>
-<text x="325" y="176" class="k">. AI/ML:</text><path class="d" d="M480 170H800"/><text x="1170" y="176" text-anchor="end">scikit-learn, Groq/Llama, Gemini</text>
-<text x="325" y="208" class="k">. Hardware:</text><path class="d" d="M480 202H810"/><text x="1170" y="208" text-anchor="end">Flight control, gesture control</text>
-<text x="325" y="270" class="k">. GitHub:</text><path class="d" d="M480 264H790"/><text x="1170" y="270" text-anchor="end">github.com/priyanshijaiswal-code</text>
-<text x="325" y="302" class="k">. Email:</text><path class="d" d="M480 296H900"/><text x="1170" y="302" text-anchor="end">priyanshij983@gmail.com</text>
-<text x="325" y="334" class="k">. Portfolio:</text><path class="d" d="M480 328H735"/><text x="1170" y="334" text-anchor="end">priyanshijaiswalportfolio.netlify.app</text>
-
-<g transform="translate(0 385)">
-<use href="#name" x="6" y="6" stroke="#7a3b5c"/>
-<use href="#name" stroke="#ffc0cb"><animate attributeName="stroke" values="#ffc0cb;#ff8fc7;#cbb7ff;#ffc0cb" dur="5s" repeatCount="indefinite"/></use>
-<rect width="1200" height="280" fill="url(#px)"/>
-</g>
-</svg>
+<path d="M-25 -19Q-15 -27 -5 -21M25 -19Q15 -27 5 -
