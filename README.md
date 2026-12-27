@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1033,100:b76e79&height=200&section=header&text=Priyanshi%20Jaiswal&fontSize=48&fontColor=ffffff&fontAlignY=38" width="100%" alt="Priyanshi Jaiswal" />
-
+<img src="assets/name.svg" width="100%" alt="Priyanshi Jaiswal" />
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=B76E79&center=true&vCenter=true&width=600&lines=Software+Developer;Full-Stack+%2B+AI+Builder;Software+meets+Hardware" alt="Typing intro" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-1a1033?style=for-the-badge&logo=netlify&logoColor=b76e79)](https://priyanshijaiswalportfolio.netlify.app)
