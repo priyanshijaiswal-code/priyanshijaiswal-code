@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+<style>
+text{font:20px Consolas,Menlo,monospace;fill:#fff}
+.k{fill:#ff8fc7}
+.d{stroke:#596273;stroke-width:3;stroke-dasharray:3 8}
+.f{animation:fl 3s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translateY(-10px)}}
+</style>
+<defs>
+<pattern id="px" y="4" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#0d1117" stroke-width="2"/></pattern>
+<g id="name" fill="none" stroke-width="1" stroke-linecap="square">
+<g transform="translate(176 20) scale(16) translate(.5 .5)">
+<path d="M0 6V0H4V3H0"/>
+<path transform="translate(6)" d="M0 6V0H4V3H0M2 4H3V5H4V6"/>
+<path transform="translate(12)" d="M0 0H4M2 0V6M0 6H4"/>
+<path transform="translate(18)" d="M0 0V2H1V3H3V2H4V0M2 3V6"/>
+<path transform="translate(24)" d="M0 6V0H4V6M0 3H4"/>
+<path transform="translate(30)" d="M0 6V0M4 0V6M0 1H1V2H2V3H3V4H4"/>
+<path transform="translate(36)" d="M4 0H0V3H4V6H0"/>
+<path transform="translate(42)" d="M0 0V6M4 0V6M0 3H4"/>
+<path transform="translate(48)" d="M0 0H4M2 0V6M0 6H4"/>
+</g>
+<g transform="translate(272 164) scale(16) translate(.5 .5)">
+<path d="M0 0H4M3 0V6H0V4"/>
+<path transform="translate(6)" d="M0 6V0H4V6M0 3H4"/>
+<path transform="translate(12)" d="M0 0H4M2 0V6M0 6H4"/>
+<path transform="translate(18)" d="M4 0H0V3H4V6H0"/>
+<path transform="translate(24)" d="M0 0V6H1V5H2V3V5H3V6H4V0"/>
+<path transform="translate(30)" d="M0 6V0H4V6M0 3H4"/>
+<path transform="translate(36)" d="M0 0V6H4"/>
+</g>
+</g>
+</defs>
+<rect width="1200" height="680" rx="16" fill="#0d1117"/>
+
+<g class="f">
+<rect x="35" y="35" width="250" height="330" rx="16" fill="#2a1b4a" stroke="#ff8fc7" stroke-width="6"/>
+<text x="55" y="75">PRIYANSHI</text>
+<text x="265" y="75" text-anchor="end" class="k">DEV</text>
+<rect x="55" y="95" width="210" height="140" rx="8" fill="#120a26"/>
+<text x="160" y="180" text-anchor="middle" class="k" style="font-size:52px">&lt;/&gt;</text>
+<text x="55" y="270" class="k">Ability: Full Stack</text>
+<text x="55" y="300">Ships ideas as apps.</text>
+<text x="55" y="340" class="k">Move: Deploy</text>
+</g>
+
+<path stroke="#596273" d="M325 45H1170M325 230H1170"/>
+<text x="325" y="80" class="k">. Role:</text><path class="d" d="M480 74H955"/><text x="1170" y="80" text-anchor="end">Software Developer</text>
+<text x="325" y="112" class="k">. Backend:</text><path class="d" d="M480 106H790"/><text x="1170" y="112" text-anchor="end">Python, FastAPI, PostgreSQL, Java</text>
+<text x="325" y="144" class="k">. Frontend:</text><path class="d" d="M480 138H750"/><text x="1170" y="144" text-anchor="end">React, Next.js, TypeScript, Three.js</text>
+<text x="325" y="176" class="k">. AI/ML:</text><path class="d" d="M480 170H800"/><text x="1170" y="176" text-anchor="end">scikit-learn, Groq/Llama, Gemini</text>
+<text x="325" y="208" class="k">. Hardware:</text><path class="d" d="M480 202H810"/><text x="1170" y="208" text-anchor="end">Flight control, gesture control</text>
+<text x="325" y="270" class="k">. GitHub:</text><path class="d" d="M480 264H790"/><text x="1170" y="270" text-anchor="end">github.com/priyanshijaiswal-code</text>
+<text x="325" y="302" class="k">. Email:</text><path class="d" d="M480 296H900"/><text x="1170" y="302" text-anchor="end">priyanshij983@gmail.com</text>
+<text x="325" y="334" class="k">. Portfolio:</text><path class="d" d="M480 328H735"/><text x="1170" y="334" text-anchor="end">priyanshijaiswalportfolio.netlify.app</text>
+
+<g transform="translate(0 385)">
+<use href="#name" x="6" y="6" stroke="#7a3b5c"/>
+<use href="#name" stroke="#ffc0cb"><animate attributeName="stroke" values="#ffc0cb;#ff8fc7;#cbb7ff;#ffc0cb" dur="5s" repeatCount="indefinite"/></use>
+<rect width="1200" height="280" fill="url(#px)"/>
+</g>
+</svg>
