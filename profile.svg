@@ -98,4 +98,36 @@ text{font:20px Consolas,Menlo,monospace;fill:#fff}
 <circle cx="-11" cy="-8.5" r="1.4" fill="#fff"/>
 <circle cx="14" cy="-8.5" r="1.4" fill="#fff"/>
 <!-- Expressive eyebrows -->
-<path d="M-25 -19Q-15 -27 -5 -21M25 -19Q15 -27 5 -
+<path d="M-25 -19Q-15 -27 -5 -21M25 -19Q15 -27 5 -21" fill="none" stroke="#1a1033" stroke-width="2.5" stroke-linecap="round"/>
+<!-- Nose -->
+<ellipse cx="0" cy="7" rx="6.5" ry="4.5" fill="#1a1033"/>
+<ellipse cx="-1.8" cy="5.8" rx="2" ry="1.2" fill="#ff8fc7" opacity=".7"/>
+<!-- Smirk / Mouth -->
+<path d="M0 11.5V17M0 17Q-12 26 -20 19M0 17Q12 26 20 19" fill="none" stroke="#1a1033" stroke-width="2.2" stroke-linecap="round"/>
+<!-- Whiskers -->
+<g fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round">
+<path d="M-28 12L-60 5M-30 18L-62 18M-28 23L-58 30"/>
+<path d="M28 12L60 5M30 18L62 18M28 23L58 30"/>
+</g>
+</g>
+<text x="55" y="270" class="k">Ability: Full Stack</text>
+<text x="55" y="300">Ships ideas as apps.</text>
+<text x="55" y="340" class="k">Move: Deploy</text>
+</g>
+
+<path stroke="#596273" d="M325 45H1170M325 230H1170"/>
+<text x="325" y="80" class="k">. Role:</text><path class="d" d="M480 74H955"/><text x="1170" y="80" text-anchor="end">Software Developer</text>
+<text x="325" y="112" class="k">. Backend:</text><path class="d" d="M480 106H790"/><text x="1170" y="112" text-anchor="end">Python, FastAPI, PostgreSQL, Java</text>
+<text x="325" y="144" class="k">. Frontend:</text><path class="d" d="M480 138H750"/><text x="1170" y="144" text-anchor="end">React, Next.js, TypeScript, Three.js</text>
+<text x="325" y="176" class="k">. AI/ML:</text><path class="d" d="M480 170H800"/><text x="1170" y="176" text-anchor="end">scikit-learn, Groq/Llama, Gemini</text>
+<text x="325" y="208" class="k">. Hardware:</text><path class="d" d="M480 202H810"/><text x="1170" y="208" text-anchor="end">Flight control, gesture control</text>
+<text x="325" y="270" class="k">. GitHub:</text><path class="d" d="M480 264H790"/><text x="1170" y="270" text-anchor="end">github.com/priyanshijaiswal-code</text>
+<text x="325" y="302" class="k">. Email:</text><path class="d" d="M480 296H900"/><text x="1170" y="302" text-anchor="end">priyanshij983@gmail.com</text>
+<text x="325" y="334" class="k">. Portfolio:</text><path class="d" d="M480 328H735"/><text x="1170" y="334" text-anchor="end">priyanshijaiswalportfolio.netlify.app</text>
+
+<g transform="translate(0 385)">
+<use href="#name" x="6" y="6" stroke="#7a3b5c"/>
+<use href="#name" stroke="#ffc0cb"><animate attributeName="stroke" values="#ffc0cb;#ff8fc7;#cbb7ff;#ffc0cb" dur="5s" repeatCount="indefinite"/></use>
+<rect width="1200" height="280" fill="url(#px)"/>
+</g>
+</svg>
