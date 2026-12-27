@@ -38,13 +38,45 @@ text{font:20px Consolas,Menlo,monospace;fill:#fff}
 <text x="55" y="75">PRIYANSHI</text>
 <text x="265" y="75" text-anchor="end" class="k">DEV</text>
 <rect x="55" y="95" width="210" height="140" rx="8" fill="#120a26"/>
-<g transform="translate(160 165)">
-<path d="M-42 -15L-38 -58L-10 -38ZM42 -15L38 -58L10 -38Z" fill="#f4a259"/>
-<ellipse rx="50" ry="44" fill="#f4a259"/>
-<g fill="none" stroke="#fff" stroke-width="3">
-<circle cx="-19" cy="-6" r="14"/>
-<circle cx="19" cy="-6" r="14"/>
-<path d="M-5 -6H5"/>
+<g transform="translate(160 168)">
+<!-- Ears -->
+<path d="M-42 -12L-48 -58L-14 -34ZM42 -12L48 -58L14 -34Z" fill="#6d8098"/>
+<path d="M-38 -18L-42 -49L-20 -32ZM38 -18L42 -49L20 -32Z" fill="#e8b8c8"/>
+<!-- Cheek fur tufts -->
+<path d="M-46 6L-64 10L-50 20L-60 28L-40 30ZM46 6L64 10L50 20L60 28L40 30Z" fill="#6d8098"/>
+<!-- Head -->
+<ellipse rx="46" ry="40" fill="#6d8098"/>
+<!-- Forehead fur ridge -->
+<path d="M-12 -36Q0 -46 12 -36L8 -26Q0 -30 -8 -26Z" fill="#4f6076"/>
+<!-- White muzzle & lower cheeks -->
+<path d="M-40 12Q-44 36 -16 38Q0 40 16 38Q44 36 40 12Q28 2 0 6Q-28 2 -40 12Z" fill="#f1f5f9"/>
+<ellipse cx="0" cy="-2" rx="30" ry="18" fill="#6d8098"/>
+<!-- White eye patches / brows -->
+<path d="M-30 -6Q-18 -24 -4 -8Q0 -2 -4 6L-28 6Z" fill="#f1f5f9"/>
+<path d="M30 -6Q18 -24 4 -8Q0 -2 4 6L28 6Z" fill="#f1f5f9"/>
+<!-- Eyes -->
+<ellipse cx="-16" cy="-7" rx="11" ry="14" fill="#f4e04d" stroke="#1a1033" stroke-width="2"/>
+<ellipse cx="16" cy="-7" rx="11" ry="14" fill="#f4e04d" stroke="#1a1033" stroke-width="2"/>
+<!-- Blinking pupils -->
+<g fill="#1a1033">
+<ellipse cx="-14" cy="-7" rx="4.5" ry="6"><animate attributeName="ry" values="6;6;0.8;6" keyTimes="0;.9;.95;1" dur="4s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="14" cy="-7" rx="4.5" ry="6"><animate attributeName="ry" values="6;6;0.8;6" keyTimes="0;.9;.95;1" dur="4s" repeatCount="indefinite"/></ellipse>
+</g>
+<!-- Eye glints -->
+<circle cx="-12.5" cy="-10" r="1.6" fill="#fff"/>
+<circle cx="15.5" cy="-10" r="1.6" fill="#fff"/>
+<!-- Expressive eyebrows -->
+<path d="M-29 -22Q-17 -31 -6 -24M29 -22Q17 -31 6 -24" fill="none" stroke="#1a1033" stroke-width="3" stroke-linecap="round"/>
+<!-- Nose -->
+<ellipse cx="0" cy="8" rx="8" ry="5.5" fill="#1a1033"/>
+<ellipse cx="-2" cy="6.5" rx="2.5" ry="1.5" fill="#ff8fc7" opacity=".7"/>
+<!-- Smirk / Mouth -->
+<path d="M0 13.5V20M0 20Q-14 31 -24 22M0 20Q14 31 24 22" fill="none" stroke="#1a1033" stroke-width="2.5" stroke-linecap="round"/>
+<!-- Whiskers -->
+<g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round">
+<path d="M-32 14L-72 6M-34 21L-74 21M-32 27L-70 35"/>
+<path d="M32 14L72 6M34 21L74 21M32 27L70 35"/>
+</g>
 </g>
 <g fill="#1a1033">
 <circle cx="-19" cy="-6" r="5"><animate attributeName="r" values="5;5;1;5" keyTimes="0;.9;.95;1" dur="4s" repeatCount="indefinite"/></circle>
